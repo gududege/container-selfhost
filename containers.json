@@ -7,17 +7,17 @@
     "latest_release_date": "2026-11-29",
     "status": "active",
     "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG) ",
-    "stars": 51532
+    "stars": 51558
   },
   "alist": {
     "repo": "https://github.com/alist-org/alist",
-    "latest_tag": "v3.66.0",
-    "latest_tag_date": "2026-10-21",
-    "latest_release": "v3.66.0",
-    "latest_release_date": "2026-10-21",
+    "latest_tag": "v3.67.0",
+    "latest_tag_date": "2026-12-12",
+    "latest_release": "v3.67.0",
+    "latest_release_date": "2026-12-12",
     "status": "active",
     "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
-    "stars": 50544
+    "stars": 50539
   },
   "ani-rss": {
     "repo": "https://github.com/wushuo894/ani-rss",
@@ -27,7 +27,7 @@
     "latest_release_date": "2026-12-09",
     "status": "active",
     "description": "基于RSS自动追番、订阅、下载、刮削、洗版",
-    "stars": 3616
+    "stars": 3617
   },
   "apprise": {
     "repo": "https://github.com/caronc/apprise-api",
@@ -37,7 +37,7 @@
     "latest_release_date": "2026-12-06",
     "status": "active",
     "description": "A lightweight REST framework that wraps the Apprise Notification Library",
-    "stars": 1374
+    "stars": 1378
   },
   "auto-bangumi": {
     "repo": "https://github.com/EstrellaXD/Auto_Bangumi",
@@ -57,7 +57,7 @@
     "latest_release_date": "2026-11-06",
     "status": "active",
     "description": "Backend of Bark",
-    "stars": 3748
+    "stars": 3751
   },
   "calibre-web": {
     "repo": "https://github.com/crocodilestick/Calibre-Web-Automated",
@@ -67,7 +67,7 @@
     "latest_release_date": "2026-09-28",
     "status": "active",
     "description": "Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!",
-    "stars": 6748
+    "stars": 6753
   },
   "chinese-sub-finder": {
     "repo": "https://github.com/ChineseSubFinder/ChineseSubFinder",
@@ -77,7 +77,7 @@
     "latest_release_date": "2023-11-09",
     "status": "active",
     "description": "自动化中文字幕下载。字幕网站支持 shooter、xunlei、arrst、a4k、SubtitleBest 。支持 Emby、Jellyfin、Plex、Sonarr、Radarr、TMM",
-    "stars": 3938
+    "stars": 3937
   },
   "cloudflared": {
     "repo": "https://github.com/cloudflare/cloudflared",
@@ -87,7 +87,7 @@
     "latest_release_date": "2026-12-03",
     "status": "active",
     "description": "Cloudflare Tunnel client",
-    "stars": 17038
+    "stars": 17036
   },
   "code-server": {
     "repo": "https://github.com/coder/code-server",
@@ -97,7 +97,7 @@
     "latest_release_date": "2026-12-10",
     "status": "active",
     "description": "VS Code in the browser",
-    "stars": 80061
+    "stars": 80071
   },
   "coder": {
     "repo": "https://github.com/coder/coder",
@@ -107,7 +107,7 @@
     "latest_release_date": "2026-12-08",
     "status": "active",
     "description": "Secure environments for developers and their agents",
-    "stars": 17627
+    "stars": 17631
   },
   "cookiecloud": {
     "repo": "https://github.com/easychen/CookieCloud",
@@ -117,7 +117,7 @@
     "latest_release_date": "2026-10-31",
     "status": "active",
     "description": "CookieCloud是一个和自架服务器同步浏览器Cookie和LocalStorage的小工具，支持端对端加密，可设定同步时间间隔。本仓库包含了插件和服务器端源码。CookieCloud is a small tool for synchronizing browser cookies and LocalStorage with a self-hosted server. It supports end-to-end encryption and allows for setting the synchronization interval. This repository contains both the plugin and the server-side source code",
-    "stars": 3245
+    "stars": 3242
   },
   "cypht": {
     "repo": "https://github.com/cypht-org/cypht",
@@ -127,7 +127,7 @@
     "latest_release_date": "2026-11-23",
     "status": "active",
     "description": "Cypht: Lightweight Open Source webmail aggregator [PHP, JS].  Supports IMAP/SMTP, JMAP and EWS (Exchange Web Services)",
-    "stars": 1844
+    "stars": 1845
   },
   "dashy": {
     "repo": "https://github.com/Lissy93/dashy",
@@ -137,7 +137,7 @@
     "latest_release_date": "2026-11-22",
     "status": "active",
     "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
-    "stars": 27197
+    "stars": 27202
   },
   "docker-proxy": {
     "repo": "https://github.com/dqzboy/Docker-Proxy",
@@ -157,7 +157,7 @@
     "latest_release_date": "2026-12-11",
     "status": "active",
     "description": "Realtime log viewer for containers.  Supports Docker, Swarm and K8s. ",
-    "stars": 15125
+    "stars": 15132
   },
   "dsm": {
     "repo": "https://github.com/vdsm/virtual-dsm",
@@ -167,7 +167,7 @@
     "latest_release_date": "2026-11-12",
     "status": "active",
     "description": "Virtual DSM in a Docker container.",
-    "stars": 4052
+    "stars": 4053
   },
   "duplicati": {
     "repo": "https://github.com/linuxserver/docker-duplicati",
@@ -177,7 +177,7 @@
     "latest_release_date": "2026-12-05",
     "status": "active",
     "description": "",
-    "stars": 448
+    "stars": 447
   },
   "filecodebox": {
     "repo": "https://github.com/vastsa/FileCodeBox",
@@ -187,7 +187,7 @@
     "latest_release_date": "2026-12-11",
     "status": "active",
     "description": "文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passcode Sharing Text, Files, Like Taking Express Delivery for Files）",
-    "stars": 8872
+    "stars": 8874
   },
   "flaresolverr": {
     "repo": "https://github.com/FlareSolverr/FlareSolverr",
@@ -197,7 +197,7 @@
     "latest_release_date": "2026-09-12",
     "status": "active",
     "description": "Proxy server to bypass Cloudflare protection",
-    "stars": 16464
+    "stars": 16466
   },
   "gitea": {
     "repo": "https://github.com/go-gitea/gitea",
@@ -207,7 +207,7 @@
     "latest_release_date": "2026-11-15",
     "status": "active",
     "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-    "stars": 59583
+    "stars": 59596
   },
   "grafana": {
     "repo": "https://github.com/grafana/grafana",
@@ -217,17 +217,17 @@
     "latest_release_date": "2026-12-08",
     "status": "active",
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-    "stars": 78593
+    "stars": 78503
   },
   "halo": {
     "repo": "https://github.com/halo-dev/halo",
-    "latest_tag": "v2.28.0-beta.2",
-    "latest_tag_date": "2026-12-08",
+    "latest_tag": "v2.28.0-beta.3",
+    "latest_tag_date": "2026-12-11",
     "latest_release": "v2.27.4",
     "latest_release_date": "2026-12-04",
     "status": "active",
     "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
-    "stars": 40634
+    "stars": 40646
   },
   "hlink": {
     "repo": "https://github.com/likun7981/hlink",
@@ -247,7 +247,7 @@
     "latest_release_date": "2026-12-11",
     "status": "active",
     "description": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.",
-    "stars": 34030
+    "stars": 34042
   },
   "immich": {
     "repo": "https://github.com/immich-app/immich",
@@ -257,14 +257,14 @@
     "latest_release_date": "2026-11-18",
     "status": "active",
     "description": "High performance self-hosted photo and video management solution.",
-    "stars": 121266
+    "stars": 121236
   },
   "jackett": {
     "repo": "https://github.com/Jackett/Jackett",
-    "latest_tag": "v0.25.136",
-    "latest_tag_date": "2026-12-11",
-    "latest_release": "v0.25.136",
-    "latest_release_date": "2026-12-11",
+    "latest_tag": "v0.25.143",
+    "latest_tag_date": "2026-12-12",
+    "latest_release": "v0.25.143",
+    "latest_release_date": "2026-12-12",
     "status": "active",
     "description": "API Support for your favorite torrent trackers",
     "stars": 16500
@@ -287,7 +287,7 @@
     "latest_release_date": "2026-07-05",
     "status": "active",
     "description": "Free Modern URL Shortener.",
-    "stars": 11245
+    "stars": 11244
   },
   "memos": {
     "repo": "https://github.com/usememos/memos",
@@ -297,7 +297,7 @@
     "latest_release_date": "2026-11-28",
     "status": "active",
     "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-    "stars": 65024
+    "stars": 65048
   },
   "metatube": {
     "repo": "https://github.com/metatube-community/jellyfin-plugin-metatube",
@@ -317,7 +317,7 @@
     "latest_release_date": "2026-11-11",
     "status": "active",
     "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
-    "stars": 36525
+    "stars": 36561
   },
   "music-tag": {
     "repo": "https://github.com/xhongc/music-tag-web",
@@ -327,7 +327,7 @@
     "latest_release_date": "",
     "status": "active",
     "description": "音乐标签编辑器，可编辑本地音乐文件的元数据, 音乐刮削。（Editable local music file metadata.）",
-    "stars": 6254
+    "stars": 6257
   },
   "neko": {
     "repo": "https://github.com/m1k1o/neko",
@@ -337,7 +337,7 @@
     "latest_release_date": "2026-10-15",
     "status": "active",
     "description": "A self hosted virtual browser that runs in docker and uses WebRTC.",
-    "stars": 22791
+    "stars": 22801
   },
   "newfuture-ddns": {
     "repo": "https://github.com/NewFuture/DDNS",
@@ -367,7 +367,7 @@
     "latest_release_date": "2026-11-19",
     "status": "active",
     "description": "Docker container for managing Nginx proxy hosts with a simple, powerful interface",
-    "stars": 35007
+    "stars": 35017
   },
   "npm": {
     "repo": "https://github.com/NginxProxyManager/nginx-proxy-manager",
@@ -377,7 +377,7 @@
     "latest_release_date": "2026-11-19",
     "status": "active",
     "description": "Docker container for managing Nginx proxy hosts with a simple, powerful interface",
-    "stars": 35007
+    "stars": 35017
   },
   "ntfy": {
     "repo": "https://github.com/binwiederhier/ntfy",
@@ -387,7 +387,7 @@
     "latest_release_date": "2026-12-08",
     "status": "active",
     "description": "Send push notifications to your phone or desktop using PUT/POST",
-    "stars": 36023
+    "stars": 36045
   },
   "obsidian": {
     "repo": "https://github.com/Nystik-gh/ignis",
@@ -397,7 +397,7 @@
     "latest_release_date": "2026-12-04",
     "status": "active",
     "description": "Run Obsidian as a self-hosted web app. Not remote desktop, an actual web app.",
-    "stars": 1744
+    "stars": 1748
   },
   "obsidian-sync": {
     "repo": "https://github.com/haierkeys/fast-note-sync-service",
@@ -407,7 +407,7 @@
     "latest_release_date": "2026-08-14",
     "status": "active",
     "description": "High-performance, low-latency note synchronization, online management, and remote REST API service platform.",
-    "stars": 2646
+    "stars": 2651
   },
   "opengist": {
     "repo": "https://github.com/thomiceli/opengist",
@@ -427,7 +427,7 @@
     "latest_release_date": "2026-11-19",
     "status": "active",
     "description": "A new AList Fork to Anti Trust Crisis",
-    "stars": 26124
+    "stars": 26142
   },
   "pairdrop": {
     "repo": "https://github.com/schlagmichdoch/PairDrop",
@@ -437,7 +437,7 @@
     "latest_release_date": "2026-11-26",
     "status": "active",
     "description": "PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
-    "stars": 12012
+    "stars": 12015
   },
   "portainer": {
     "repo": "https://github.com/portainer/portainer",
@@ -447,17 +447,17 @@
     "latest_release_date": "2026-12-09",
     "status": "active",
     "description": "Making Docker and Kubernetes management easy.",
-    "stars": 38984
+    "stars": 38981
   },
   "prometheus": {
     "repo": "https://github.com/prometheus/prometheus",
-    "latest_tag": "v3.17.0-rc.1",
-    "latest_tag_date": "2026-12-08",
-    "latest_release": "v3.16.0",
-    "latest_release_date": "2026-11-05",
+    "latest_tag": "v3.17.0",
+    "latest_tag_date": "2026-12-11",
+    "latest_release": "v3.17.0",
+    "latest_release_date": "2026-12-11",
     "status": "active",
     "description": "The Prometheus monitoring system and time series database.",
-    "stars": 68513
+    "stars": 68405
   },
   "prometheus-exporter": {
     "repo": "https://github.com/prometheus/node_exporter",
@@ -467,7 +467,7 @@
     "latest_release_date": "2026-11-19",
     "status": "active",
     "description": "Exporter for machine metrics",
-    "stars": 14030
+    "stars": 14032
   },
   "qbittorrent": {
     "repo": "https://github.com/linuxserver/docker-qbittorrent",
@@ -487,17 +487,17 @@
     "latest_release_date": "2026-11-26",
     "status": "active",
     "description": "",
-    "stars": 11130
+    "stars": 11129
   },
   "rustdesk": {
     "repo": "https://github.com/rustdesk/rustdesk",
-    "latest_tag": "nightly",
-    "latest_tag_date": "2026-12-05",
+    "latest_tag": "fdroid-version",
+    "latest_tag_date": "2024-05-11",
     "latest_release": "1.5.5",
     "latest_release_date": "2026-12-08",
     "status": "active",
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-    "stars": 134582
+    "stars": 134748
   },
   "semaphore": {
     "repo": "https://github.com/semaphoreui/semaphore",
@@ -507,7 +507,7 @@
     "latest_release_date": "2026-11-10",
     "status": "active",
     "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
-    "stars": 14539
+    "stars": 14544
   },
   "shadowsocks-rust-client": {
     "repo": "https://github.com/shadowsocks/shadowsocks-rust",
@@ -517,7 +517,7 @@
     "latest_release_date": "2026-08-26",
     "status": "active",
     "description": "A Rust port of shadowsocks",
-    "stars": 11046
+    "stars": 11050
   },
   "shadowsocks-rust-server": {
     "repo": "https://github.com/shadowsocks/shadowsocks-rust",
@@ -527,7 +527,7 @@
     "latest_release_date": "2026-08-26",
     "status": "active",
     "description": "A Rust port of shadowsocks",
-    "stars": 11046
+    "stars": 11050
   },
   "snappymail": {
     "repo": "https://github.com/the-djmaze/snappymail",
@@ -537,7 +537,7 @@
     "latest_release_date": "2026-12-09",
     "status": "active",
     "description": "Simple, modern \u0026 fast web-based email client",
-    "stars": 1785
+    "stars": 1787
   },
   "sslocal": {
     "repo": "https://github.com/shadowsocks/shadowsocks-rust",
@@ -547,7 +547,7 @@
     "latest_release_date": "2026-08-26",
     "status": "active",
     "description": "A Rust port of shadowsocks",
-    "stars": 11046
+    "stars": 11050
   },
   "steam-headless": {
     "repo": "https://github.com/Steam-Headless/docker-steam-headless",
@@ -557,7 +557,7 @@
     "latest_release_date": "2023-09-29",
     "status": "active",
     "description": "A Headless Steam Docker image supporting NVIDIA GPU and accessible via Web UI",
-    "stars": 5025
+    "stars": 5027
   },
   "swingmusic": {
     "repo": "https://github.com/swingmx/swingmusic",
@@ -567,7 +567,7 @@
     "latest_release_date": "2026-06-12",
     "status": "active",
     "description": " Swing Music is a beautiful, self-hosted music player for your local audio files. Like a cooler Spotify ... but bring your own music.",
-    "stars": 2109
+    "stars": 2111
   },
   "syncthing": {
     "repo": "https://github.com/syncthing/syncthing",
@@ -577,7 +577,7 @@
     "latest_release_date": "2026-12-08",
     "status": "active",
     "description": "Open Source Continuous File Synchronization",
-    "stars": 91635
+    "stars": 91583
   },
   "talebook": {
     "repo": "https://github.com/talebook/talebook",
@@ -607,7 +607,7 @@
     "latest_release_date": "2026-12-08",
     "status": "active",
     "description": "Official Transmission BitTorrent client repository",
-    "stars": 15540
+    "stars": 15548
   },
   "upsnap": {
     "repo": "https://github.com/seriousm4x/UpSnap",
@@ -617,7 +617,7 @@
     "latest_release_date": "2026-12-09",
     "status": "active",
     "description": "A simple wake on lan web app written with SvelteKit, Go and PocketBase.",
-    "stars": 6501
+    "stars": 6502
   },
   "uptime-kuma": {
     "repo": "https://github.com/louislam/uptime-kuma",
@@ -627,7 +627,7 @@
     "latest_release_date": "2026-12-01",
     "status": "active",
     "description": "A fancy self-hosted monitoring tool",
-    "stars": 95408
+    "stars": 95449
   },
   "vaultwarden": {
     "repo": "https://github.com/dani-garcia/vaultwarden",
@@ -637,7 +637,7 @@
     "latest_release_date": "2026-11-01",
     "status": "active",
     "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-    "stars": 72425
+    "stars": 72467
   },
   "zerotier": {
     "repo": "https://github.com/zerotier/ZeroTierOne",
@@ -647,6 +647,6 @@
     "latest_release_date": "2026-05-28",
     "status": "active",
     "description": "A Smart Ethernet Switch for Earth",
-    "stars": 17326
+    "stars": 17327
   }
 }
