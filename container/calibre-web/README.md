@@ -130,7 +130,44 @@ This tells CWA to avoid enabling WAL on the Calibre `metadata.db` and the `app.d
 | eBook metadata editing and deletion support | Metadata download from various sources (extensible via plugins) | eBook download restriction to logged-in users |
 | Public user registration support | Send eBooks to E-Readers with a single click | Sync Kobo devices with your Calibre library |
 | In-browser eBook reading support for multiple formats | Content hiding based on categories and Custom Column content per user | "Magic Link" login for easy access on eReaders |
-| Enhanced OAuth 2.0/OIDC authentication with auto-discovery | Advanced search and filtering options | Multilingual user interface supporting 20+ [languages](https://github.com/janeczku/calibre-web/wiki/Translation-Status) |
+| Enhanced OAuth 2.0/OIDC authentication with auto-discovery | Advanced search and filtering options | Multilingual user interface supporting 20+ languages ([help translate](https://hosted.weblate.org/projects/calibre-web-automated/)) |
+
+##### Optional Automatic Generic OAuth Login
+
+CWA can optionally initiate Generic OAuth authentication automatically when an unauthenticated visitor accesses the home page through a configured hostname.
+
+This feature is disabled by default and does not change existing authentication behavior unless explicitly enabled.
+
+**Configuration**
+
+Set the following environment variable in your Docker Compose configuration:
+
+```yaml
+environment:
+  - CWA_OAUTH_AUTO_LOGIN_HOSTS=books.example.com
+```
+
+Multiple hostnames can be specified using commas:
+
+```env
+CWA_OAUTH_AUTO_LOGIN_HOSTS=books.example.com,library.example.com
+```
+
+**Behavior**
+
+- Only explicitly configured hostnames trigger automatic OAuth login.
+- The feature applies only to the home page (`/`).
+- Existing authenticated CWA sessions are not redirected.
+- Other hostnames, including local network addresses, retain their normal behavior.
+- Generic OAuth must already be configured and its login endpoint available.
+- Automatic retries are limited to prevent redirect loops.
+- Users can still initiate OAuth login manually after a failed automatic attempt.
+
+**Security considerations**
+
+This feature only initiates the existing authentication flow. It does not bypass authentication or authorization checks.
+
+When deployed behind a reverse proxy, ensure that the proxy correctly validates and forwards the original hostname and that untrusted clients cannot manipulate trusted forwarding headers.
 
 ## Plus these _**CWA Specific Features**_ on top:
 
@@ -353,6 +390,8 @@ services:
       - TZ=Europe/London
       # Hardcover API Key required for Hardcover as a Metadata Provider, get one here: https://docs.hardcover.app/api/getting-started/
       - HARDCOVER_TOKEN=your_hardcover_api_key_here
+      # Optional Google Books API key for the Google Metadata Provider (own daily quota instead of the shared keyless one), get one here: https://developers.google.com/books/docs/v1/using#APIKey
+      # - GOOGLE_BOOKS_API_KEY=your_google_books_api_key_here
       # If your library is on a network share (e.g., NFS/SMB), disable WAL to reduce locking issues
       # Accepts: true/false (default: false)
       - NETWORK_SHARE_MODE=false
