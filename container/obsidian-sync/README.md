@@ -176,6 +176,15 @@ services:
     image: haierkeys/fast-note-sync-service:latest
     container_name: fast-note-sync-service
     restart: always
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "20m"
+        max-file: "3"
+    # Optional for a VPS with 1–2 GB RAM
+    # mem_limit: 512m
+    # environment:
+    #   - GOMEMLIMIT=384MiB
     ports:
       - "9000:9000"  # RESTful API & WebSocket port (where /api/user/sync is the WebSocket interface address)
     volumes:
@@ -216,6 +225,8 @@ Download the latest version for your system from [Releases](https://github.com/h
 The default configuration file is `config.yaml`. The application automatically searches in the **root directory** or the **config/** directory.
 
 View the complete configuration example: [config/config.yaml](https://github.com/haierkeys/fast-note-sync-service/blob/master/config/config.yaml)
+
+Deployment and operations guides: [Configuration Reference](docs/runbook/configuration.en.md) · [Reverse Proxy and Private-Network Access](docs/runbook/reverse-proxy.en.md) · [Upgrade Guide](docs/runbook/upgrade.en.md) · [Troubleshooting](docs/runbook/troubleshooting.en.md)
 
 ## 🌐 Nginx Reverse Proxy Example
 
