@@ -68,6 +68,8 @@ docker compose up -d
 ### 一键部署脚本
 仓库内置 [`install/DockerProxy_Install.sh`](./install/DockerProxy_Install.sh)，交互式菜单一键完成「安装依赖 → 启动 Docker 镜像加速 →（可选）渲染 Nginx/Caddy 反代」。
 
+先将脚本下载到文件，下载成功后再执行，避免长脚本触发命令行参数长度限制，并保留交互菜单输入。
+
 ```shell
 # CentOS && RHEL && Rocky
 yum -y install curl
@@ -75,13 +77,16 @@ yum -y install curl
 apt -y install curl
 
 # 国外环境
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/dqzboy/Docker-Proxy/main/install/DockerProxy_Install.sh)"
+curl -fsSL https://raw.githubusercontent.com/dqzboy/Docker-Proxy/main/install/DockerProxy_Install.sh \
+  -o DockerProxy_Install.sh && bash DockerProxy_Install.sh
 
 # 国内环境cdn加速地址
-bash -c "$(curl -fsSL https://cdn.jsdelivr.net/gh/dqzboy/Docker-Proxy/install/DockerProxy_Install.sh)"
+curl -fsSL https://cdn.jsdelivr.net/gh/dqzboy/Docker-Proxy/install/DockerProxy_Install.sh \
+  -o DockerProxy_Install.sh && bash DockerProxy_Install.sh
 
 # 国内Github代理地址
-bash -c "$(curl -fsSL https://ghp.ci/https://raw.githubusercontent.com/dqzboy/Docker-Proxy/main/install/DockerProxy_Install.sh)"
+curl -fsSL https://ghp.ci/https://raw.githubusercontent.com/dqzboy/Docker-Proxy/main/install/DockerProxy_Install.sh \
+  -o DockerProxy_Install.sh && bash DockerProxy_Install.sh
 ```
 
 > 脚本会自动：检查并安装 Docker / Docker Compose；生成随机 `GO_PROXY_ADMIN_TOKEN` 写入 `.env`；可选部署 Nginx / Caddy 反代。
